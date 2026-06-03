@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Juan Sucre 👋
 
-<!--
-**JSuc17/JSuc17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Infrastructure and Technical Support professional with experience in Windows Server, Microsoft 365, Google Workspace migrations, Intune, Entra ID, IIS, SQL Server, Docker, Nginx, Linux troubleshooting, and automation workflows.
 
-Here are some ideas to get you started:
+I focus on solving real infrastructure problems, automating repetitive IT tasks, supporting production environments, and integrating tools such as Power Automate, Microsoft Graph, backend APIs, and AI agent-based systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main Areas
+
+* IT Infrastructure & Technical Support
+* Microsoft 365 / Entra ID / Intune
+* Windows Server, IIS and SQL Server
+* Docker, Nginx and Linux troubleshooting
+* PowerShell automation
+* Power Automate and webhook integrations
+* AI agents and workflow orchestration
+* Deployment documentation and incident resolution
+
+## Featured Projects
+
+* IT automation scripts
+* Microsoft 365 and Google Workspace migration toolkit
+* Windows Server deployment playbooks
+* AI agents operations lab
+* Support and troubleshooting guides
+
+## About Me
+
+I enjoy working on practical IT solutions, documenting technical processes, troubleshooting complex issues, and improving internal workflows through automation and infrastructure best practices.
